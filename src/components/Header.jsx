@@ -1,6 +1,7 @@
+import React from "react";
 import NavBar from "./NavBar.jsx";
 
-export default function Header({ mode }) {
+function Header({ mode }) {
   return (
     <header className={`siteHeader ${mode === "dark" ? "siteHeader--dark" : ""}`}>
       <div className="siteHeader__inner">
@@ -10,3 +11,5 @@ export default function Header({ mode }) {
     </header>
   );
 }
+
+export default React.memo(Header);

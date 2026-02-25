@@ -1,6 +1,7 @@
+import { memo } from "react";
 import { useMode } from "../context/ModeContext.jsx";
 
-export default function ModeToggle() {
+function ModeToggle() {
   const { mode, setMode } = useMode();
   const isDark = mode === "dark";
 
@@ -26,3 +27,5 @@ export default function ModeToggle() {
     </div>
   );
 }
+
+export default memo(ModeToggle);
